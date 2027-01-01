@@ -1,3 +1,5 @@
 # Quick Crossword
 
-Static crossword app for GitHub Pages. Engine and styling are independent of puzzle data. Add a 13×13 puzzle with four clues for each answer in `puzzles/`, then update `manifest.json` with its path and set `latest`. The engine validates grids at load time and saves progress on this browser. No backend or credentials needed. Enable Pages from main / root in repository settings.
+Static GitHub Pages application. Keep index.html, engine.js and style.css stable. For each release add a numbered JSON in puzzles/, add its sorted answer list to used-words.json under published, append to manifest (oldest first), set latest, and delete all but the last five puzzle files and manifest entries. Never delete registry records. The legacy registry is seeded from available prior chat answer lists, not a guaranteed exhaustive record.
+
+Run `node scripts/validate.mjs` before committing. CI repeats structural checks and compares the registry to the previous revision. Dictionary suitability, inflections and clue meaning require separate editorial review. Branch-based Pages deployment is independent of CI; run validation before pushing. Progress is stored in the browser.

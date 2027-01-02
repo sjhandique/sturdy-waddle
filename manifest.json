@@ -1,9 +1,13 @@
 {
-  "latest": "puzzles/014.json",
+  "latest": "puzzles/015.json",
   "puzzles": [
     {
       "path": "puzzles/014.json",
       "title": "Quick Crossword No. 14"
+    },
+    {
+      "path": "puzzles/015.json",
+      "title": "Quick Crossword No. 15"
     }
   ]
 }
